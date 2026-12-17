@@ -8,7 +8,9 @@ $senha = $_POST["senha"] ?? "";
 $nome_estab = trim($_POST["nomeESTAB"] ?? "");
 
 if ($nome === "" || $senha === "" || $nome_estab === "") {
-    exit("Preencha todos os campos.");
+    $msg = "Preencha todos os campos.";
+    include_once "../error.php";
+    exit;
 }
 
 $sql = "SELECT * FROM usuarios WHERE nome = ?";
@@ -20,6 +22,7 @@ $resultado = $stmt->get_result();
 if($resultado->num_rows>0){
     $msg = "Esse usuario já existe.";
     include_once "../error.php";
+    exit;
 };
 
 
@@ -42,10 +45,11 @@ if ($stmt->execute()) {
     exit;
 } else {
     $msg = "Erro ao cadastrar usuario";
-    include_once "/error.php";
+    include_once "../error.php";
+    exit;
 }
 
-header("Location: /pages/login.html");
+header("Location: ../pages/login.html");
 exit;
 
 ?>

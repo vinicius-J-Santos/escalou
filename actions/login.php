@@ -9,6 +9,7 @@ $senha = $_POST["senha"] ?? "";
 if ($nome === "" || $senha === "") {
     $msg = "Preencha todos os campos!";
     include_once "../error.php";
+    exit;
 }
 
 $sql = "SELECT * FROM usuarios WHERE nome = ?";
@@ -32,6 +33,9 @@ if ($usuario && password_verify($senha, $usuario['senha_hash'])) {
     exit;
 
 } else {
-    header("Location: ../pages/login.html");
+    $msg = "Nome de usuário ou senha incorretos.";
+    include_once "../error.php";
     exit;
 }
+
+?>
