@@ -13,6 +13,7 @@ echo "funcionarios";
     <form action="actions/cadastrarFuncionario.php" method="post">
         <label for="nome">Insira o nome do seu funcionario:</label>
         <input type="text" name="nome" id="nome">
+        <i data-lucide="user-plus"></i>
         <input type="submit" value="Pronto">
     </form>
     <div>

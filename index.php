@@ -8,6 +8,7 @@ include_once 'actions/auth.php';
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Escalou</title>
+    <script src="https://unpkg.com/lucide@latest"></script>
 </head>
 <body>
 
@@ -34,4 +35,7 @@ include_once 'actions/auth.php';
     
 
 </body>
+<script>
+    lucide.createIcons();
+</script>
 </html>
