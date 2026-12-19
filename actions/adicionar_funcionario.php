@@ -2,7 +2,7 @@
 include_once "../bd.php";
 session_start();
 
-$id_funcionario = trim($_POST["funcionario"]) ?? "";
+$id_funcionario = trim($_POST["funcionario"] ?? "");
 $id_dia = $_POST["id_dia"];
 $periodo = $_POST["periodo"];
 
