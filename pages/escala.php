@@ -21,10 +21,6 @@ $periodos = [
     <div class="page-heading">
         <h1>Minha escala</h1>
         <p>Confira a organização da sua equipe durante a semana.</p>
-        <a class="export-link" href="pages/exportar_escala.php">
-            <i data-lucide="image-down"></i>
-            Exportar escala como imagem
-        </a>
     </div>
 
     <div class="schedule-grid">
@@ -83,5 +79,11 @@ $periodos = [
                 <?php endforeach; ?>
             </article>
         <?php endforeach; ?>
+    </div>
+    <div class="export-section">
+        <a class="export-link" href="pages/exportar_escala.php">
+            <i data-lucide="image-down"></i>
+            Exportar escala como imagem
+        </a>
     </div>
 </section>
