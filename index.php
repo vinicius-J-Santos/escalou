@@ -27,8 +27,8 @@ if (!in_array($tela, $paginas, true)) {
             </a>
 
             <div class="account-area">
-                <span><?php echo htmlspecialchars($_SESSION["nome"]); ?></span>
-                <a href="actions/logout.php" aria-label="Sair da conta">
+                <a class="logout-link" href="actions/logout.php" aria-label="Sair da conta de <?php echo htmlspecialchars($_SESSION["nome"], ENT_QUOTES, "UTF-8"); ?>">
+                    <span><?php echo htmlspecialchars($_SESSION["nome"], ENT_QUOTES, "UTF-8"); ?></span>
                     <i data-lucide="log-out"></i>
                 </a>
             </div>
