@@ -265,7 +265,7 @@ a {
 
 .account-area {
     display: flex;
-    align-items: center;
+    align-content: center;
     gap: 12px;
     font-size: .9rem;
 }

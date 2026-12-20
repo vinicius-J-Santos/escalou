@@ -30,7 +30,6 @@ if (!in_array($tela, $paginas, true)) {
                 <span><?php echo htmlspecialchars($_SESSION["nome"]); ?></span>
                 <a href="actions/logout.php" aria-label="Sair da conta">
                     <i data-lucide="log-out"></i>
-                    <span>Sair</span>
                 </a>
             </div>
         </header>
