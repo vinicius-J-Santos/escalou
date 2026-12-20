@@ -15,7 +15,7 @@ if (!in_array($func, ["login", "signup"], true)) {
     <script src="https://unpkg.com/lucide@0.575.0"></script>
 </head>
 <body class="auth-page">
-    <main class="auth-page">
+    <main class="auth-layout">
         <header class="brand">
             <i class="brand-icon" data-lucide="calendar-clock"></i>
             <h1>Escalou</h1>
