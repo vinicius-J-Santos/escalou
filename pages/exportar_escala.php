@@ -1,5 +1,11 @@
 <?php
-include_once __DIR__ . "/../actions/auth.php";
+session_start();
+
+if (!isset($_SESSION["id"])) {
+    header("Location: login.php?func=login");
+    exit;
+}
+
 include_once __DIR__ . "/../includes/obter_escala.php";
 
 $periodos = [
